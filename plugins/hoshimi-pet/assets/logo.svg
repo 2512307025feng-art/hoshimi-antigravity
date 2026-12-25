@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="hoshimi-pet-night" cx="38%" cy="28%" r="80%">
+      <stop stop-color="#443980"/>
+      <stop offset=".57" stop-color="#222054"/>
+      <stop offset="1" stop-color="#10132f"/>
+    </radialGradient>
+    <linearGradient id="hoshimi-pet-prism" x1="0" x2="1" y1=".08" y2=".86">
+      <stop stop-color="#fff5d0"/>
+      <stop offset=".28" stop-color="#ffa5d8"/>
+      <stop offset=".54" stop-color="#c2b6ff"/>
+      <stop offset=".78" stop-color="#99efff"/>
+      <stop offset="1" stop-color="#e4fff1"/>
+    </linearGradient>
+    <linearGradient id="hoshimi-pet-twins" x2=".8" y2="1">
+      <stop stop-color="#fff3bd"/>
+      <stop offset=".55" stop-color="#ffc18a"/>
+      <stop offset="1" stop-color="#ff91c9"/>
+    </linearGradient>
+  </defs>
+  <circle cx="128" cy="128" r="102" fill="url(#hoshimi-pet-night)" stroke="#9083c8" stroke-width="2"/>
+  <circle cx="128" cy="128" r="94" fill="none" stroke="#c1a9ef" stroke-opacity=".25"/>
+  <ellipse cx="127" cy="131" rx="83" ry="42" transform="rotate(-26 127 131)" fill="none"
+           stroke="#b4a4ff" stroke-opacity=".36" stroke-dasharray="2 5"/>
+  <g fill="#e0d7ff">
+    <circle cx="67" cy="93" r="2"/><circle cx="97" cy="61" r="1.7"/><circle cx="157" cy="62" r="2.4"/>
+    <circle cx="189" cy="72" r="1.6"/><circle cx="196" cy="132" r="2.1"/><circle cx="160" cy="195" r="2"/>
+    <circle cx="111" cy="205" r="1.6"/><circle cx="51" cy="132" r="1.6"/><circle cx="80" cy="153" r="1.7"/>
+  </g>
+  <path d="M126 56C135 101 148 114 194 126C148 137 135 151 126 197C116 151 103 137 57 126C103 114 116 101 126 56Z"
+        fill="#ba9cff" fill-opacity=".25" stroke="#c4b1ff" stroke-opacity=".23" stroke-width="8"/>
+  <path d="M126 61C135 103 149 117 190 126C149 136 135 150 126 192C116 150 102 136 61 126C102 117 116 103 126 61Z"
+        fill="url(#hoshimi-pet-prism)" stroke="#fff1ff" stroke-width="1.5"/>
+  <path d="M126 72C128 109 141 121 176 126C143 128 128 144 126 180C124 144 110 130 75 126C110 122 124 108 126 72Z"
+        fill="#fff" fill-opacity=".34"/>
+  <g fill="url(#hoshimi-pet-twins)" stroke="#fff3db" stroke-width="1">
+    <path d="M180 81Q184 96 200 100Q184 104 180 120Q176 104 160 100Q176 96 180 81Z"/>
+    <path d="M76 164Q79 176 92 179Q79 182 76 195Q73 182 60 179Q73 176 76 164Z"/>
+  </g>
+</svg>

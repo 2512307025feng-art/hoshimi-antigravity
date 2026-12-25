@@ -1,0 +1,7 @@
+{
+  "name": "hoshimi-pet",
+  "displayName": "星弥桌宠 · Hoshimi Pet",
+  "version": "1.0.0",
+  "description": "挂载在 Antigravity 输入栏正上方的星弥桌宠，复用本地 Gemini 原版与魔术师双皮肤，联动 AI 思考/工具/压缩状态，并在外观设置页提供独立开关。",
+  "logo": "assets/logo.svg"
+}

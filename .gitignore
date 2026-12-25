@@ -1,0 +1,10 @@
+# Local runtime settings (personal preferences)
+plugins/hoshimi-pet/data/settings.json
+*.tmp
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/

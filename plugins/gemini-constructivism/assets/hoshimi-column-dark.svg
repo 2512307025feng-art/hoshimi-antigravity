@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+  <defs>
+    <style>
+      .col-twinkle-a { animation: colTwinkleA 8.5s ease-in-out infinite; }
+      .col-twinkle-b { animation: colTwinkleB 10.5s ease-in-out infinite; }
+      @keyframes colTwinkleA {
+        0%, 100% { opacity: 0.78; }
+        50% { opacity: 0.28; }
+      }
+      @keyframes colTwinkleB {
+        0%, 100% { opacity: 0.34; }
+        50% { opacity: 0.82; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .col-twinkle-a, .col-twinkle-b { animation: none; opacity: 0.65; }
+      }
+    </style>
+
+    <linearGradient id="railLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9B8CFF" stop-opacity="0"/>
+      <stop offset="16%" stop-color="#9B8CFF" stop-opacity="0.28"/>
+      <stop offset="52%" stop-color="#F484B8" stop-opacity="0.22"/>
+      <stop offset="84%" stop-color="#8CD4FF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#8CD4FF" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="railRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F6C86E" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#F6C86E" stop-opacity="0.26"/>
+      <stop offset="54%" stop-color="#A88BFF" stop-opacity="0.24"/>
+      <stop offset="84%" stop-color="#F484B8" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#F484B8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 贴合阅读列外沿的极细星轨垂线（non-scaling-stroke 防止随宽度变粗） -->
+  <line x1="12" y1="30" x2="12" y2="970" stroke="url(#railLeft)" stroke-width="1" vector-effect="non-scaling-stroke"/>
+  <line x1="988" y1="30" x2="988" y2="970" stroke="url(#railRight)" stroke-width="1" vector-effect="non-scaling-stroke"/>
+
+  <!-- 左侧嵌套锚定画布（保持四角星挂坠 1:1 比例不拉伸） -->
+  <svg x="0" y="0" width="40" height="1000" viewBox="0 0 40 1000" preserveAspectRatio="xMinYMid meet">
+    <g transform="translate(12, 190)" class="col-twinkle-a">
+      <path d="M0 -10 C0.9 -3, 3 -0.9, 10 0 C3 0.9, 0.9 3, 0 10 C-0.9 3, -3 0.9, -10 0 C-3 -0.9, -0.9 -3, 0 -10 Z" fill="#C4A6FF"/>
+    </g>
+    <g transform="translate(12, 515)" class="col-twinkle-b">
+      <path d="M0 -8 C0.7 -2.4, 2.4 -0.7, 8 0 C2.4 0.7, 0.7 2.4, 0 8 C-0.7 2.4, -2.4 0.7, -8 0 C-2.4 -0.7, -0.7 -2.4, 0 -8 Z" fill="#F484B8"/>
+    </g>
+    <circle cx="12" cy="340" r="1.8" fill="#8CD4FF" opacity="0.55"/>
+    <circle cx="12" cy="765" r="2.1" fill="#C49BFF" opacity="0.48"/>
+  </svg>
+
+  <!-- 右侧嵌套锚定画布（琥珀金与星蓝挂坠呼应） -->
+  <svg x="960" y="0" width="40" height="1000" viewBox="0 0 40 1000" preserveAspectRatio="xMaxYMid meet">
+    <g transform="translate(28, 250)" class="col-twinkle-b">
+      <path d="M0 -10 C0.9 -3, 3 -0.9, 10 0 C3 0.9, 0.9 3, 0 10 C-0.9 3, -3 0.9, -10 0 C-3 -0.9, -0.9 -3, 0 -10 Z" fill="#F6C86E"/>
+    </g>
+    <g transform="translate(28, 635)" class="col-twinkle-a">
+      <path d="M0 -8.5 C0.75 -2.5, 2.5 -0.75, 8.5 0 C2.5 0.75, 0.75 2.5, 0 8.5 C-0.75 2.5, -2.5 0.75, -8.5 0 C-2.5 -0.75, -0.75 -2.5, 0 -8.5 Z" fill="#8CD4FF"/>
+    </g>
+    <circle cx="28" cy="435" r="1.8" fill="#F484B8" opacity="0.52"/>
+    <circle cx="28" cy="825" r="2.1" fill="#F6C86E" opacity="0.48"/>
+  </svg>
+</svg>

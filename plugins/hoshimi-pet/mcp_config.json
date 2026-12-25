@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hoshimi-pet": {
+      "command": "node",
+      "args": ["C:\\Users\\86183\\.gemini\\config\\plugins\\hoshimi-pet\\src\\server.mjs"]
+    }
+  }
+}

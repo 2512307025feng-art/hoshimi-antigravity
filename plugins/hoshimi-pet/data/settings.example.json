@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "skin": "gemini",
+  "position": "right",
+  "size": 180,
+  "roam": true,
+  "idleInterval": 45
+}

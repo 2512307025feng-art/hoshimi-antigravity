@@ -1,0 +1,62 @@
+{
+  "id": "gemini-constructivism-dark",
+  "label": "Gemini Constructivism",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0E1124",
+    "foreground": "#ECEFFE",
+    "primary": "#A592FF",
+    "primaryForeground": "#0E1124",
+    "codeForeground": "#D8CBFF",
+    "sidebar": "#11152DE0",
+    "card": "#171B36D9",
+    "homeGlow": "#A592FF2B",
+    "border": "#8CD4FF36",
+    "cardBorder": "#F484B86E",
+    "link": "#8CD4FF",
+    "success": "#6EE7B7",
+    "warning": "#F6C86E",
+    "error": "#F67BA8",
+    "sidebarStrong": "#0E1228EB",
+    "cardStrong": "#1B2040E8",
+    "borderStrong": "#8CD4FF54",
+    "cardBorderStrong": "#F484B899"
+  },
+  "syntax": {
+    "comment": "#848DBA",
+    "punctuation": "#9DA5CE",
+    "property": "#A8BAFF",
+    "deleted": "#F8719D",
+    "inserted": "#7BE4B9",
+    "tag": "#F484B8",
+    "constant": "#F48EC1",
+    "number": "#F6C86E",
+    "string": "#8CE0C3",
+    "attrName": "#B7A6FF",
+    "builtin": "#7CE2F2",
+    "operator": "#D89CF6",
+    "variable": "#E4E8FF",
+    "attrValue": "#8CE0C3",
+    "keyword": "#C49BFF",
+    "function": "#85D0FF",
+    "className": "#F5D07E",
+    "regex": "#F3A982"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/gemini-home-wallpaper.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/gemini-chat-wallpaper.webp",
+      "rendering": "auto",
+      "opacity": 0.96
+    },
+    "chatColumn": {
+      "src": "assets/hoshimi-column-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.82
+    }
+  }
+}
